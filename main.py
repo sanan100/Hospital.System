@@ -1,11 +1,11 @@
 from hospital import Hospital
 import os
 import msvcrt
-hospital = Hospital("BAKU HOSPITAL")
+hospital = Hospital()
 
 def menu():
     options = ["Add Doctor", "Add Patient", "Show All Doctors", "Show All Patients",
-               "Create Appointmets", "Show All Appointmets","Exit"]
+               "Create Appointments", "Show All Appointments","Exit"]
     selected = 0
     while True:
         os.system("cls")
@@ -33,18 +33,18 @@ def app():
         elif choice == 1:
             hospital.addPatient()
         elif choice == 2:
-            hospital.shoWDoctors
+            hospital.showDoctors()
         elif choice == 3:
             hospital.showPatients()
         elif choice == 4:
             hospital.createAppointment()
         elif choice == 5:
-            hospital.showAppointments
-        elif choice == 8:
+            hospital.showAppointments()
+        elif choice == 6:
             break
         input("\nDavam etmək üçün Enter basin...")
-      except:
-        print("please enter correct data")
+      except Exception as e:
+        print(e)
 
 
 app()

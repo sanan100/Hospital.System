@@ -7,6 +7,6 @@ class Doctor(Person):
       self.experience = getInt("experience:")
 
     def showInfo(self):
-        Person.showInfo(self)
+        super().showInfo(self)
         print("SPECIALIZATION:",self.specialization)
         print("EXPERIENCE:",self.experience)

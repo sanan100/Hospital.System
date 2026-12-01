@@ -1,6 +1,6 @@
 from utils import *
 class Person:
-    def __init__(self,name,surname,age,phone):
+    def __init__(self):
         self.name = getText("Name:")
         self.surname = getText("Surname:")
         self.age = getAge("Age:")
